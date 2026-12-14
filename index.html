@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="RIYOX is a photographer and videographer based in Morocco. Explore selected live, portrait, podcast, film and brand work.">
+<title>RIYOX — Photographer &amp; Videographer</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600&display=swap">
+<style>
+/* Layout: dark editorial portfolio. One big wordmark hero, full-bleed galleries, film frames that move. */
+:root{
+  --bg:#0b0b0c;
+  --bg-2:#141415;
+  --ink:#ece9e2;
+  --ink-dim:#9b9890;
+  --line:#26262a;
+  --accent:#ff5a1f;
+  --f-display:'Anton','Impact','Arial Narrow',sans-serif;
+  --f-body:'Poppins','Helvetica Neue',Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1280px;margin:0 auto}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.logo{font-family:var(--f-display);font-size:24px;letter-spacing:.06em;text-decoration:none}
+.logo i{display:inline-block;width:7px;height:7px;background:var(--accent);margin-left:6px;vertical-align:middle}
+.nav{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;min-width:0}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink-dim);white-space:nowrap;padding:8px 0}
+.nav a:hover,.nav a:focus-visible{color:var(--accent);outline:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;aspect-ratio:4/5;max-height:900px;background:var(--bg-2)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:drift 22s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 2%,transparent 55%)}
+.hero .wrap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:28px}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink);margin:0 0 6px}
+.word{font-family:var(--f-display);font-size:clamp(5.5rem,29vw,23rem);line-height:.86;margin:0;letter-spacing:.01em;text-transform:uppercase}
+.rule{height:3px;background:var(--accent);margin:18px 0 14px;transform-origin:left;animation:grow 1.2s .2s both cubic-bezier(.2,.7,.2,1)}
+.meta{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-dim)}
+@media(min-width:800px){.hero{aspect-ratio:16/9}.hero img{object-position:50% 28%}}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-1%,1%)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* marquee */
+.marq{background:var(--accent);color:#0b0b0c;overflow:hidden;white-space:nowrap;border-block:1px solid var(--accent)}
+.marq div{display:inline-flex;animation:slide 28s linear infinite;padding:12px 0}
+.marq span{font-family:var(--f-display);font-size:20px;letter-spacing:.08em;text-transform:uppercase;padding:0 22px}
+.marq span::after{content:"";display:inline-block;width:8px;height:8px;background:#0b0b0c;margin-left:44px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding-block:72px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px 24px;margin-bottom:28px}
+.tag{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+h2{font-family:var(--f-display);font-weight:400;font-size:clamp(2.6rem,9vw,5.6rem);line-height:.95;margin:0;text-transform:uppercase;text-wrap:balance}
+.sub{color:var(--ink-dim);max-width:34ch;margin:0;font-weight:300}
+.sub-h{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-dim);margin:36px 0 12px}
+
+/* about */
+.about{display:grid;gap:32px;grid-template-columns:1fr;align-items:center}
+.about img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.about p{font-size:clamp(1.1rem,2.6vw,1.35rem);font-weight:300;margin:18px 0 0;max-width:36ch}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid var(--line);margin-top:28px;padding-top:20px}
+.cols h3{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:500;margin:0 0 8px}
+.cols ul{list-style:none;margin:0;padding:0;font-size:15px;line-height:1.9}
+@media(min-width:800px){.about{grid-template-columns:1.1fr 1fr;gap:56px}}
+
+/* galleries */
+.zoom{overflow:hidden;background:var(--bg-2);cursor:zoom-in;margin:0;position:relative}
+.zoom img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.zoom:hover img{transform:scale(1.05)}
+.g{display:grid;gap:8px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.wide{aspect-ratio:16/10}
+.g3 .zoom{aspect-ratio:3/4}
+.g2 .zoom{aspect-ratio:4/5}
+.bw .zoom{aspect-ratio:3/4}
+.bw img{filter:grayscale(1)}
+.bw .zoom:hover img{filter:none}
+.masonry{columns:2;column-gap:8px}
+.masonry .zoom{break-inside:avoid;margin-bottom:8px}
+.masonry .zoom img{height:auto}
+@media(min-width:800px){.masonry{columns:3}.g2.four{grid-template-columns:repeat(4,1fr)}}
+
+/* video cards */
+figcaption{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--ink-dim);padding:10px 0 0}
+figcaption::before{content:"";display:inline-block;width:7px;height:7px;background:var(--accent);margin-right:8px}
+.vids{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 8px}
+@media(min-width:800px){.vids{grid-template-columns:repeat(4,1fr)}}
+
+/* films */
+.film{display:grid;gap:22px;padding-block:28px;border-top:1px solid var(--line)}
+.film:first-of-type{border-top:0;padding-top:0}
+.film h3{font-family:var(--f-display);font-weight:400;font-size:clamp(2.4rem,8vw,4.4rem);line-height:1;margin:0;text-transform:uppercase}
+.film p{color:var(--ink-dim);font-weight:300;margin:10px 0 22px;max-width:30ch}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--accent);color:#0b0b0c;font-family:var(--f-display);font-size:20px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:14px 22px;transition:transform .25s}
+.btn:hover,.btn:focus-visible{transform:translateX(6px);outline:2px solid var(--ink);outline-offset:3px}
+.btn svg{width:16px;height:16px;fill:currentColor}
+@media(min-width:800px){.film{grid-template-columns:1.5fr 1fr;align-items:center;gap:48px;padding-block:40px}.film.flip .reel{order:2}}
+
+
+/* real video */
+.vid{aspect-ratio:9/16;background:#000;overflow:hidden}
+.vid video,.reel video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.reel{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000}
+.reel.tall{aspect-ratio:9/16;max-width:360px;width:100%;margin-inline:auto}
+.wide-v{aspect-ratio:16/9;margin-bottom:0}
+.wide-v video{object-fit:cover}
+
+/* brands strip */
+.brands{display:flex;flex-wrap:wrap;gap:12px 40px;font-family:var(--f-display);font-size:clamp(1.8rem,6vw,3rem);text-transform:uppercase;letter-spacing:.03em;margin-top:8px}
+.brands span{color:var(--ink-dim);transition:color .3s}
+.brands span:hover{color:var(--accent)}
+
+/* contact */
+.contact{background:var(--accent);color:#0b0b0c}
+.contact h2{font-size:clamp(3.2rem,15vw,11rem);line-height:.88}
+.cgrid{display:grid;gap:40px;margin-top:36px;align-items:start}
+.contact h3{font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;margin:0 0 14px}
+.form{display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-size:11px;letter-spacing:.25em;text-transform:uppercase;font-weight:600}
+.form input,.form select,.form textarea{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;font-weight:400;color:var(--ink);background:#0b0b0c;border:2px solid #0b0b0c;border-radius:0;padding:12px 14px;width:100%;min-width:0}
+.form textarea{min-height:120px;resize:vertical}
+.form input:focus-visible,.form select:focus-visible,.form textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.form .btn{background:#0b0b0c;color:var(--accent);justify-content:center;width:100%}
+.form .btn:hover,.form .btn:focus-visible{outline-color:#0b0b0c}
+.form small{font-size:12px;font-weight:500}
+.direct{display:grid;gap:0;border-top:2px solid #0b0b0c}
+.direct a,.direct .row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:2px solid #0b0b0c;text-decoration:none;font-size:clamp(1rem,3.8vw,1.25rem);font-weight:500;min-width:0}
+.direct span.v{overflow-wrap:anywhere;min-width:0}
+.lab{display:flex;align-items:center;gap:10px;flex:none}
+.ic{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8}
+.direct small{font-size:10px;letter-spacing:.28em;text-transform:uppercase;font-weight:600;flex:none}
+.direct a:hover,.direct a:focus-visible{background:#0b0b0c;color:var(--accent);padding-inline:12px;outline:none}
+.copy{font:inherit;font-size:10px;letter-spacing:.25em;text-transform:uppercase;font-weight:600;background:#0b0b0c;color:var(--accent);border:0;padding:9px 12px;cursor:pointer;flex:none}
+.also{margin:26px 0 0;font-size:13px;font-weight:500}
+@media(min-width:800px){.cgrid{grid-template-columns:1.1fr 1fr;gap:64px}}
+footer{padding-block:24px;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--ink-dim)}
+footer .wrap{display:flex;justify-content:space-between}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(5,5,6,.94);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lb.open{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+
+/* reveal: resting state is visible; only below-the-fold items get a pre-state */
+.rv{transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.pre{opacity:0;transform:translateY(28px)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rv.pre{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">RIYOX<i></i></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a><a href="#live">Live</a><a href="#portraits">Portraits</a><a href="#podcast">Podcast</a><a href="#films">Films</a><a href="#brands">Brands</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <img src="img/p-001-000.jpg" alt="RIYOX in a cap and silver sunglasses, looking down">
+    <div class="wrap">
+      <p class="eyebrow">Photographer &amp; Videographer</p>
+      <h1 class="word">RIYOX</h1>
+      <div class="rule"></div>
+      <div class="meta"><span>Selected works</span><span>2026</span></div>
+    </div>
+  </div>
+
+  <div class="marq" aria-hidden="true"><div>
+    <span>Portraits &amp; fashion</span><span>Events &amp; festivals</span><span>Podcast production</span><span>Cinematic &amp; short-form video</span>
+    <span>Portraits &amp; fashion</span><span>Events &amp; festivals</span><span>Podcast production</span><span>Cinematic &amp; short-form video</span>
+  </div></div>
+
+  <section id="about"><div class="wrap">
+    <div class="about">
+      <figure class="zoom rv" style="aspect-ratio:5/4"><img src="img/p-002-003.jpg" alt="Portrait of a young man in gold sunglasses against a yellow wall and blue sky"></figure>
+      <div class="rv">
+        <p class="tag">About</p>
+        <h2>The eye behind the frame.</h2>
+        <p>RIYOX is a photographer and videographer drawn to people, performances and places. Every project is shaped through light, framing, movement and a careful edit.</p>
+        <div class="cols">
+          <div><h3>Photography</h3><ul><li>Portraits &amp; fashion</li><li>Events &amp; festivals</li><li>Brand imagery</li></ul></div>
+          <div><h3>Videography</h3><ul><li>Brand &amp; cinematic films</li><li>Podcasts &amp; live</li><li>Short-form content</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="live" style="background:var(--bg-2)"><div class="wrap">
+    <div class="sec-head rv"><div><p class="tag">Live events &amp; festivals</p><h2>Live energy.</h2></div><p class="sub">Artists, stages and festival nights, caught in the moment.</p></div>
+    <div class="g rv">
+      <figure class="zoom wide"><img src="img/p-003-004.jpg" alt="DJ in a hooded robe playing in front of a red graffiti-style LED screen"></figure>
+      <div class="g g3">
+        <figure class="zoom"><img src="img/p-003-005.jpg" alt="Performer in a light blue gandoura holding metal krakeb castanets"></figure>
+        <figure class="zoom"><img src="img/p-003-006.jpg" alt="Artist in a yellow hoodie with a microphone on stage"></figure>
+        <figure class="zoom"><img src="img/p-003-007.jpg" alt="Rapper on stage under magenta light"></figure>
+      </div>
+    </div>
+    <p class="sub-h rv">On stage &mdash; voices, strings and the moments between</p>
+    <div class="g g2 rv">
+      <figure class="zoom" style="aspect-ratio:3/4"><img src="img/p-004-008.jpg" alt="Singer in white and red embroidered robe playing a sintir against cyan stage visuals"></figure>
+      <figure class="zoom" style="aspect-ratio:3/4"><img src="img/p-004-009.jpg" alt="Guitarist smiling on stage with congas behind him"></figure>
+    </div>
+    <div class="g g3 bw rv" style="margin-top:8px">
+      <figure class="zoom"><img src="img/p-004-010.jpg" alt="Black and white shot of a rapper on stage beside a lighting truss"></figure>
+      <figure class="zoom"><img src="img/p-004-011.jpg" alt="Black and white shot of a rapper crouching with a microphone"></figure>
+      <figure class="zoom"><img src="img/p-004-012.jpg" alt="Black and white shot of a rapper at the mic stand"></figure>
+    </div>
+  </div></section>
+
+  <section id="portraits"><div class="wrap">
+    <div class="sec-head rv"><div><p class="tag">Brand &amp; model photography</p><h2>Identity.</h2></div><p class="sub">Portraits that carry culture, attitude and a sense of place.</p></div>
+    <div class="masonry rv">
+      <figure class="zoom"><img src="img/p-005-013.jpg" alt="Model in a black puffer vest with arms crossed, in a shop with toy buses on the shelf" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-014.jpg" alt="Young man in a Morocco jersey sitting on a carved throne" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-015.jpg" alt="Model with braids and a black cap, side profile" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-016.jpg" alt="Young man wrapped in a Moroccan flag over a green jersey" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-017.jpg" alt="Traditional water seller in a red outfit with a pom-pom hat and brass cups" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-018.jpg" alt="Model with braids against a graffiti wall" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-019.jpg" alt="Model seated on the floor in black and grey" loading="lazy"></figure>
+    </div>
+    <p class="sub-h rv">Editorial &mdash; bold colour, styling and natural light</p>
+    <figure class="zoom rv" style="aspect-ratio:4/5;max-width:420px"><img src="img/p-006-020.jpg" alt="Editorial portrait in sunglasses and a yellow jersey" loading="lazy"></figure>
+  </div></section>
+
+  <section id="podcast" style="background:var(--bg-2)"><div class="wrap">
+    <div class="sec-head rv"><div><p class="tag">Podcast &amp; video production</p><h2>On air.</h2></div><p class="sub">Podcast sessions framed to keep the speaker at the centre. From indoor conversations to street interviews.</p></div>
+    <div class="vids rv">
+      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/rooftop.jpg" aria-label="Podcast guest speaking on a rooftop"><source src="vid/rooftop.mp4" type="video/mp4"></video></div><figcaption>Rooftop session</figcaption></figure>
+      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/studio.jpg" aria-label="Chef speaking at a studio set"><source src="vid/studio.mp4" type="video/mp4"></video></div><figcaption>Studio set</figcaption></figure>
+      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/indoor.jpg" aria-label="Guest in a cream sweater, indoor session"><source src="vid/indoor.mp4" type="video/mp4"></video></div><figcaption>Indoor session</figcaption></figure>
+      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/street.jpg" aria-label="Guest during a street interview"><source src="vid/street.mp4" type="video/mp4"></video></div><figcaption>Min Zero / Street talk</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section id="films"><div class="wrap">
+    <div class="sec-head rv"><div><p class="tag">Cinematic film</p><h2>Moving pictures.</h2></div><p class="sub">Press play to watch. Sound is off until you turn it on.</p></div>
+
+    <article class="film rv">
+      <div class="reel"><video muted loop playsinline preload="metadata" controls poster="img/casablanca.jpg" data-auto aria-label="Casablanca film"><source src="vid/casablanca.mp4" type="video/mp4"></video></div>
+      <div><p class="tag">Film 01</p><h3>Casablanca.</h3><p>White architecture, tramlines and the Atlantic.</p>
+        <a class="btn" href="https://www.instagram.com/reel/DgfaAw-IM6b/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a></div>
+    </article>
+
+    <article class="film flip rv">
+      <div class="reel"><video muted loop playsinline preload="metadata" controls poster="img/marrakech.jpg" data-auto aria-label="Marrakech film"><source src="vid/marrakech.mp4" type="video/mp4"></video></div>
+      <div><p class="tag">Film 02</p><h3>Marrakech.</h3><p>Minarets, souks and the rhythm of the medina.</p>
+        <a class="btn" href="https://www.instagram.com/reel/De48EtxIeuQ/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a></div>
+    </article>
+
+    <article class="film rv" id="garnier">
+      <div class="reel tall"><video muted loop playsinline preload="metadata" controls poster="img/garnier.jpg" data-auto aria-label="Garnier film"><source src="vid/garnier.mp4" type="video/mp4"></video></div>
+      <div><p class="tag">Brand work</p><h3>Garnier.</h3><p>Hair care, barbershop culture and the people in the room.</p>
+        <a class="btn" href="https://www.instagram.com/reel/Da5UMzLIamU/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a></div>
+    </article>
+  </div></section>
+
+  <section id="brands" style="background:var(--bg-2)"><div class="wrap">
+    <div class="sec-head rv"><div><p class="tag">Brand film / eyewear</p><h2>Ice style.</h2></div><p class="sub">Eyewear against sunlit rooftops and street walls.</p></div>
+    <div class="reel wide-v rv"><video muted loop playsinline preload="metadata" controls poster="img/icestyle.jpg" data-auto aria-label="Ice Style eyewear film"><source src="vid/icestyle.mp4" type="video/mp4"></video></div>
+    <p class="sub-h rv">Brands I worked with</p>
+    <div class="brands rv"><span>Garnier</span><span>Vintage T-shirt</span><span>Ice Style</span></div>
+  </div></section>
+
+  <section id="contact" class="contact"><div class="wrap">
+    <h2>Let's work together.</h2>
+    <div class="cgrid">
+      <form class="form" id="cf" onsubmit="return false">
+        <h3>Tell me about your project</h3>
+        <label for="cn">Your name<input id="cn" type="text" autocomplete="name" placeholder="Name"></label>
+        <label for="cs">What do you need
+          <select id="cs">
+            <option>Portraits &amp; fashion</option>
+            <option>Events &amp; festivals</option>
+            <option>Podcast production</option>
+            <option>Cinematic &amp; short-form video</option>
+            <option>Brand work</option>
+          </select>
+        </label>
+        <label for="cm">Message<textarea id="cm" placeholder="Date, place, what you have in mind"></textarea></label>
+        <a class="btn" id="wa" href="https://wa.me/212656895507" target="_blank" rel="noopener">Send on WhatsApp <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a>
+        <small>Opens WhatsApp with your message ready to send.</small>
+      </form>
+      <div>
+        <h3>Or reach me directly</h3>
+        <div class="direct">
+          <a href="https://wa.me/212656895507" target="_blank" rel="noopener"><span class="lab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z" stroke-linejoin="round"/><path d="M8 9.5h8M8 12.5h5" stroke-linecap="round"/></svg><small>WhatsApp</small></span><span class="v">+212 656 895507</span></a>
+          <div class="row"><span class="lab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z" stroke-linejoin="round"/><path d="M3.5 6.5 12 13l8.5-6.5" stroke-linejoin="round"/></svg><small>Email</small></span><span class="v" id="mail">ridahaddad1996@gmail.com</span><button class="copy" id="copy" type="button">Copy</button></div>
+          <a href="https://instagram.com/riyox_96" target="_blank" rel="noopener"><span class="lab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l1.5-2.5h7L17 8h4v11H3z" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.6"/></svg><small>Instagram</small></span><span class="v">@riyox_96</span></a>
+          <a href="https://instagram.com/riyox_lens" target="_blank" rel="noopener"><span class="lab"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l1.5-2.5h7L17 8h4v11H3z" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.6"/></svg><small>Instagram</small></span><span class="v">@riyox_lens</span></a>
+        </div>
+        <p class="also">Garnier &middot; Vintage T-shirt &middot; Ice Style</p>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><span>RIYOX</span><span>2026</span></div></footer>
+<div class="lb" id="lb" role="dialog" aria-label="Enlarged photo"><img alt=""></div>
+
+<script>
+(function(){
+  // lightbox
+  var lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+  function close(){lb.classList.remove('open');lbi.removeAttribute('src')}
+  document.querySelectorAll('.zoom:not([data-nozoom]) img').forEach(function(im){
+    im.parentElement.addEventListener('click',function(){lbi.src=im.src;lbi.alt=im.alt;lb.classList.add('open')});
+  });
+  lb.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+
+  // videos: muted previews play while visible; unmuting one pauses the others
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  vids.forEach(function(v){
+    v.addEventListener('play',function(){
+      if(!v.muted)vids.forEach(function(o){if(o!==v&&!o.muted)o.pause()});
+    });
+  });
+  if('IntersectionObserver' in window&&!still){
+    var vo=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        var v=e.target;
+        if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}
+        else if(v.muted)v.pause();
+      });
+    },{threshold:.5});
+    document.querySelectorAll('video[data-auto]').forEach(function(v){vo.observe(v)});
+  }
+
+  // reveal on scroll: only items below the fold start hidden
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}});
+  },{threshold:.08}):null;
+  document.querySelectorAll('.rv').forEach(function(el){
+    if(io&&el.getBoundingClientRect().top>window.innerHeight){el.classList.add('pre');io.observe(el)}
+  });
+
+  // copy email
+  var b=document.getElementById('copy'),m=document.getElementById('mail');
+  b.addEventListener('click',function(){
+    function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)}
+    try{navigator.clipboard.writeText(m.textContent).then(ok,sel)}catch(e){sel()}
+    function sel(){var r=document.createRange();r.selectNodeContents(m);var s=getSelection();s.removeAllRanges();s.addRange(r)}
+  });
+  // contact form builds a WhatsApp link with the message prefilled
+  var wl=document.getElementById('wa'),fn=document.getElementById('cn'),fs=document.getElementById('cs'),fm=document.getElementById('cm');
+  function build(){
+    var t='Hello RIYOX,'+(fn.value?' I am '+fn.value+'.':'')+' I am interested in: '+fs.value+'.'+(fm.value?'\n'+fm.value:'');
+    wl.href='https://wa.me/212656895507?text='+encodeURIComponent(t);
+  }
+  [fn,fs,fm].forEach(function(x){x.addEventListener('input',build);x.addEventListener('change',build)});
+  build();
+})();
+</script>
+</body>
+</html>
