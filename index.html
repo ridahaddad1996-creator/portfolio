@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="RIYOX is a photographer and videographer based in Morocco. Explore selected live, portrait, podcast, film and brand work.">
-<title>RIYOX — Photographer &amp; Videographer</title>
+<meta name="description" content="RIYOX est photographe et vidéaste au Maroc. Découvrez une sélection de projets live, portraits, podcasts, films et marques." data-i18n="meta.description" data-i18n-attr="content">
+<title data-i18n="meta.title">RIYOX — Photographe &amp; vidéaste</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap">
 <style>
 /* Layout: dark editorial portfolio. One big wordmark hero, full-bleed galleries, film frames that move. */
 :root{
@@ -39,6 +39,13 @@ a{color:inherit}
 .nav::-webkit-scrollbar{display:none}
 .nav a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--ink-dim);white-space:nowrap;padding:8px 0}
 .nav a:hover,.nav a:focus-visible{color:var(--accent);outline:none}
+.language-switcher{display:flex;align-items:center;gap:2px;flex:none;border:1px solid var(--line);border-radius:999px;padding:3px}
+.language-switcher button{padding:5px 7px;border:0;border-radius:999px;background:transparent;color:var(--ink-dim);font:500 10px var(--f-body);cursor:pointer}
+.language-switcher button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+.language-switcher button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+html[lang="ar"] body{font-family:'Cairo',sans-serif}
+html[lang="ar"] h2,html[lang="ar"] .film h3,html[lang="ar"] .btn,html[lang="ar"] .marq span{font-family:'Cairo',sans-serif}
+html[lang="ar"] .nav a{letter-spacing:0}
 
 /* hero */
 .hero{position:relative;overflow:hidden;aspect-ratio:4/5;max-height:900px;background:var(--bg-2)}
@@ -169,127 +176,132 @@ footer .wrap{display:flex;justify-content:space-between}
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#top">RIYOX<i></i></a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#about">About</a><a href="#live">Live</a><a href="#portraits">Portraits</a><a href="#podcast">Podcast</a><a href="#films">Films</a><a href="#brands">Brands</a><a href="#contact">Contact</a>
+    <nav class="nav" aria-label="Sections" data-i18n="nav.sections" data-i18n-attr="aria-label">
+      <a href="#about" data-i18n="nav.about">À propos</a><a href="#live" data-i18n="nav.live">Live</a><a href="#portraits" data-i18n="nav.portraits">Portraits</a><a href="#podcast" data-i18n="nav.podcast">Podcast</a><a href="#films" data-i18n="nav.films">Films</a><a href="#brands" data-i18n="nav.brands">Marques</a><a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
+    <div class="language-switcher" role="group" aria-label="Langue" data-i18n="nav.language" data-i18n-attr="aria-label">
+      <button type="button" data-language="ar" aria-label="العربية" aria-pressed="false">AR</button>
+      <button type="button" data-language="fr" aria-label="Français" aria-pressed="true">FR</button>
+      <button type="button" data-language="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
   </div>
 </header>
 
 <main id="top">
   <div class="hero">
-    <img src="img/p-001-000.jpg" alt="RIYOX in a cap and silver sunglasses, looking down">
+    <img src="img/p-001-000.jpg" alt="RIYOX portant une casquette et des lunettes de soleil argentées, le regard baissé" data-i18n="hero.image" data-i18n-attr="alt">
     <div class="wrap">
-      <p class="eyebrow">Photographer &amp; Videographer</p>
+      <p class="eyebrow" data-i18n="hero.role">Photographe &amp; vidéaste</p>
       <h1 class="word">RIYOX</h1>
       <div class="rule"></div>
-      <div class="meta"><span>Selected works</span><span>2026</span></div>
+      <div class="meta"><span data-i18n="hero.selected">Projets choisis</span><span>2026</span></div>
     </div>
   </div>
 
   <div class="marq" aria-hidden="true"><div>
-    <span>Portraits &amp; fashion</span><span>Events &amp; festivals</span><span>Podcast production</span><span>Cinematic &amp; short-form video</span>
-    <span>Portraits &amp; fashion</span><span>Events &amp; festivals</span><span>Podcast production</span><span>Cinematic &amp; short-form video</span>
+    <span data-i18n="marquee.portraits">Portraits &amp; mode</span><span data-i18n="marquee.events">Événements &amp; festivals</span><span data-i18n="marquee.podcast">Production de podcasts</span><span data-i18n="marquee.video">Films &amp; formats courts</span>
+    <span data-i18n="marquee.portraits">Portraits &amp; mode</span><span data-i18n="marquee.events">Événements &amp; festivals</span><span data-i18n="marquee.podcast">Production de podcasts</span><span data-i18n="marquee.video">Films &amp; formats courts</span>
   </div></div>
 
   <section id="about"><div class="wrap">
     <div class="about">
-      <figure class="zoom rv" style="aspect-ratio:5/4"><img src="img/p-002-003.jpg" alt="Portrait of a young man in gold sunglasses against a yellow wall and blue sky"></figure>
+      <figure class="zoom rv" style="aspect-ratio:5/4"><img src="img/p-002-003.jpg" alt="Portrait d’un jeune homme aux lunettes dorées devant un mur jaune et un ciel bleu" data-i18n="about.image" data-i18n-attr="alt"></figure>
       <div class="rv">
-        <p class="tag">About</p>
-        <h2>The eye behind the frame.</h2>
-        <p>RIYOX is a photographer and videographer drawn to people, performances and places. Every project is shaped through light, framing, movement and a careful edit.</p>
+        <p class="tag" data-i18n="about.tag">À propos</p>
+        <h2 data-i18n="about.title">L’œil derrière l’image.</h2>
+        <p data-i18n="about.description">RIYOX est photographe et vidéaste, attiré par les personnes, les performances et les lieux. Chaque projet prend forme à travers la lumière, le cadrage, le mouvement et un montage soigné.</p>
         <div class="cols">
-          <div><h3>Photography</h3><ul><li>Portraits &amp; fashion</li><li>Events &amp; festivals</li><li>Brand imagery</li></ul></div>
-          <div><h3>Videography</h3><ul><li>Brand &amp; cinematic films</li><li>Podcasts &amp; live</li><li>Short-form content</li></ul></div>
+          <div><h3 data-i18n="about.photo">Photographie</h3><ul><li data-i18n="about.photo1">Portraits &amp; mode</li><li data-i18n="about.photo2">Événements &amp; festivals</li><li data-i18n="about.photo3">Images de marque</li></ul></div>
+          <div><h3 data-i18n="about.video">Vidéo</h3><ul><li data-i18n="about.video1">Films de marque &amp; cinéma</li><li data-i18n="about.video2">Podcasts &amp; live</li><li data-i18n="about.video3">Formats courts</li></ul></div>
         </div>
       </div>
     </div>
   </div></section>
 
   <section id="live" style="background:var(--bg-2)"><div class="wrap">
-    <div class="sec-head rv"><div><p class="tag">Live events &amp; festivals</p><h2>Live energy.</h2></div><p class="sub">Artists, stages and festival nights, caught in the moment.</p></div>
+    <div class="sec-head rv"><div><p class="tag" data-i18n="live.tag">Événements live &amp; festivals</p><h2 data-i18n="live.title">L’énergie du live.</h2></div><p class="sub" data-i18n="live.description">Des artistes, des scènes et des nuits de festival saisis sur le vif.</p></div>
     <div class="g rv">
-      <figure class="zoom wide"><img src="img/p-003-004.jpg" alt="DJ in a hooded robe playing in front of a red graffiti-style LED screen"></figure>
+      <figure class="zoom wide"><img src="img/p-003-004.jpg" alt="DJ en robe à capuche devant un écran LED rouge façon graffiti" data-i18n="live.image1" data-i18n-attr="alt"></figure>
       <div class="g g3">
-        <figure class="zoom"><img src="img/p-003-005.jpg" alt="Performer in a light blue gandoura holding metal krakeb castanets"></figure>
-        <figure class="zoom"><img src="img/p-003-006.jpg" alt="Artist in a yellow hoodie with a microphone on stage"></figure>
-        <figure class="zoom"><img src="img/p-003-007.jpg" alt="Rapper on stage under magenta light"></figure>
+        <figure class="zoom"><img src="img/p-003-005.jpg" alt="Artiste en gandoura bleu clair tenant des krakebs en métal" data-i18n="live.image2" data-i18n-attr="alt"></figure>
+        <figure class="zoom"><img src="img/p-003-006.jpg" alt="Artiste en sweat jaune avec un micro sur scène" data-i18n="live.image3" data-i18n-attr="alt"></figure>
+        <figure class="zoom"><img src="img/p-003-007.jpg" alt="Rappeur sur scène sous une lumière magenta" data-i18n="live.image4" data-i18n-attr="alt"></figure>
       </div>
     </div>
-    <p class="sub-h rv">On stage &mdash; voices, strings and the moments between</p>
+    <p class="sub-h rv" data-i18n="live.subheading">Sur scène — voix, cordes et instants suspendus</p>
     <div class="g g2 rv">
-      <figure class="zoom" style="aspect-ratio:3/4"><img src="img/p-004-008.jpg" alt="Singer in white and red embroidered robe playing a sintir against cyan stage visuals"></figure>
-      <figure class="zoom" style="aspect-ratio:3/4"><img src="img/p-004-009.jpg" alt="Guitarist smiling on stage with congas behind him"></figure>
+      <figure class="zoom" style="aspect-ratio:3/4"><img src="img/p-004-008.jpg" alt="Chanteur en robe brodée blanche et rouge jouant du sintir sur fond de scène cyan" data-i18n="live.image5" data-i18n-attr="alt"></figure>
+      <figure class="zoom" style="aspect-ratio:3/4"><img src="img/p-004-009.jpg" alt="Guitariste souriant sur scène, avec des congas derrière lui" data-i18n="live.image6" data-i18n-attr="alt"></figure>
     </div>
     <div class="g g3 bw rv" style="margin-top:8px">
-      <figure class="zoom"><img src="img/p-004-010.jpg" alt="Black and white shot of a rapper on stage beside a lighting truss"></figure>
-      <figure class="zoom"><img src="img/p-004-011.jpg" alt="Black and white shot of a rapper crouching with a microphone"></figure>
-      <figure class="zoom"><img src="img/p-004-012.jpg" alt="Black and white shot of a rapper at the mic stand"></figure>
+      <figure class="zoom"><img src="img/p-004-010.jpg" alt="Photo en noir et blanc d’un rappeur sur scène près d’une structure d’éclairage" data-i18n="live.image7" data-i18n-attr="alt"></figure>
+      <figure class="zoom"><img src="img/p-004-011.jpg" alt="Photo en noir et blanc d’un rappeur accroupi avec un micro" data-i18n="live.image8" data-i18n-attr="alt"></figure>
+      <figure class="zoom"><img src="img/p-004-012.jpg" alt="Photo en noir et blanc d’un rappeur devant son pied de micro" data-i18n="live.image9" data-i18n-attr="alt"></figure>
     </div>
   </div></section>
 
   <section id="portraits"><div class="wrap">
-    <div class="sec-head rv"><div><p class="tag">Brand &amp; model photography</p><h2>Identity.</h2></div><p class="sub">Portraits that carry culture, attitude and a sense of place.</p></div>
+    <div class="sec-head rv"><div><p class="tag" data-i18n="portraits.tag">Photo de marque &amp; mode</p><h2 data-i18n="portraits.title">Identité.</h2></div><p class="sub" data-i18n="portraits.description">Des portraits empreints de culture, de caractère et d’un lieu.</p></div>
     <div class="masonry rv">
-      <figure class="zoom"><img src="img/p-005-013.jpg" alt="Model in a black puffer vest with arms crossed, in a shop with toy buses on the shelf" loading="lazy"></figure>
-      <figure class="zoom"><img src="img/p-005-014.jpg" alt="Young man in a Morocco jersey sitting on a carved throne" loading="lazy"></figure>
-      <figure class="zoom"><img src="img/p-005-015.jpg" alt="Model with braids and a black cap, side profile" loading="lazy"></figure>
-      <figure class="zoom"><img src="img/p-005-016.jpg" alt="Young man wrapped in a Moroccan flag over a green jersey" loading="lazy"></figure>
-      <figure class="zoom"><img src="img/p-005-017.jpg" alt="Traditional water seller in a red outfit with a pom-pom hat and brass cups" loading="lazy"></figure>
-      <figure class="zoom"><img src="img/p-005-018.jpg" alt="Model with braids against a graffiti wall" loading="lazy"></figure>
-      <figure class="zoom"><img src="img/p-005-019.jpg" alt="Model seated on the floor in black and grey" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-013.jpg" alt="Modèle en doudoune noire, bras croisés, dans une boutique avec des bus miniatures en rayon" data-i18n="portraits.image1" data-i18n-attr="alt" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-014.jpg" alt="Jeune homme en maillot du Maroc assis sur un trône sculpté" data-i18n="portraits.image2" data-i18n-attr="alt" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-015.jpg" alt="Modèle tressé portant une casquette noire, de profil" data-i18n="portraits.image3" data-i18n-attr="alt" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-016.jpg" alt="Jeune homme drapé dans le drapeau marocain par-dessus un maillot vert" data-i18n="portraits.image4" data-i18n-attr="alt" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-017.jpg" alt="Vendeur d’eau traditionnel en tenue rouge, chapeau à pompon et gobelets en laiton" data-i18n="portraits.image5" data-i18n-attr="alt" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-018.jpg" alt="Modèle tressé devant un mur de graffiti" data-i18n="portraits.image6" data-i18n-attr="alt" loading="lazy"></figure>
+      <figure class="zoom"><img src="img/p-005-019.jpg" alt="Modèle assis au sol, vêtu de noir et de gris" data-i18n="portraits.image7" data-i18n-attr="alt" loading="lazy"></figure>
     </div>
-    <p class="sub-h rv">Editorial &mdash; bold colour, styling and natural light</p>
-    <figure class="zoom rv" style="aspect-ratio:4/5;max-width:420px"><img src="img/p-006-020.jpg" alt="Editorial portrait in sunglasses and a yellow jersey" loading="lazy"></figure>
+    <p class="sub-h rv" data-i18n="portraits.subheading">Éditorial — couleurs franches, style et lumière naturelle</p>
+    <figure class="zoom rv" style="aspect-ratio:4/5;max-width:420px"><img src="img/p-006-020.jpg" alt="Portrait éditorial avec lunettes de soleil et maillot jaune" data-i18n="portraits.image8" data-i18n-attr="alt" loading="lazy"></figure>
   </div></section>
 
   <section id="podcast" style="background:var(--bg-2)"><div class="wrap">
-    <div class="sec-head rv"><div><p class="tag">Podcast &amp; video production</p><h2>On air.</h2></div><p class="sub">Podcast sessions framed to keep the speaker at the centre. From indoor conversations to street interviews.</p></div>
+    <div class="sec-head rv"><div><p class="tag" data-i18n="podcast.tag">Podcast &amp; production vidéo</p><h2 data-i18n="podcast.title">À l’antenne.</h2></div><p class="sub" data-i18n="podcast.description">Des sessions podcast cadrées pour placer la voix au centre, des conversations en studio aux interviews de rue.</p></div>
     <div class="vids rv">
-      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/rooftop.jpg" aria-label="Podcast guest speaking on a rooftop"><source src="vid/rooftop.mp4" type="video/mp4"></video></div><figcaption>Rooftop session</figcaption></figure>
-      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/studio.jpg" aria-label="Chef speaking at a studio set"><source src="vid/studio.mp4" type="video/mp4"></video></div><figcaption>Studio set</figcaption></figure>
-      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/indoor.jpg" aria-label="Guest in a cream sweater, indoor session"><source src="vid/indoor.mp4" type="video/mp4"></video></div><figcaption>Indoor session</figcaption></figure>
-      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/street.jpg" aria-label="Guest during a street interview"><source src="vid/street.mp4" type="video/mp4"></video></div><figcaption>Min Zero / Street talk</figcaption></figure>
+      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/rooftop.jpg" aria-label="Invité de podcast parlant sur un toit" data-i18n="podcast.video1" data-i18n-attr="aria-label"><source src="vid/rooftop.mp4" type="video/mp4"></video></div><figcaption data-i18n="podcast.caption1">Session sur le toit</figcaption></figure>
+      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/studio.jpg" aria-label="Chef parlant sur un plateau de studio" data-i18n="podcast.video2" data-i18n-attr="aria-label"><source src="vid/studio.mp4" type="video/mp4"></video></div><figcaption data-i18n="podcast.caption2">Plateau studio</figcaption></figure>
+      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/indoor.jpg" aria-label="Invité en pull crème lors d’une session en intérieur" data-i18n="podcast.video3" data-i18n-attr="aria-label"><source src="vid/indoor.mp4" type="video/mp4"></video></div><figcaption data-i18n="podcast.caption3">Session en intérieur</figcaption></figure>
+      <figure style="margin:0"><div class="vid"><video controls playsinline preload="none" poster="img/street.jpg" aria-label="Invité pendant une interview de rue" data-i18n="podcast.video4" data-i18n-attr="aria-label"><source src="vid/street.mp4" type="video/mp4"></video></div><figcaption data-i18n="podcast.caption4">Min Zero / Discussion de rue</figcaption></figure>
     </div>
   </div></section>
 
   <section id="films"><div class="wrap">
-    <div class="sec-head rv"><div><p class="tag">Cinematic film</p><h2>Moving pictures.</h2></div><p class="sub">Press play to watch. Sound is off until you turn it on.</p></div>
+    <div class="sec-head rv"><div><p class="tag" data-i18n="films.tag">Film cinématographique</p><h2 data-i18n="films.title">L’image en mouvement.</h2></div><p class="sub" data-i18n="films.description">Lancez la lecture pour regarder. Le son est désactivé jusqu’à ce que vous l’activiez.</p></div>
 
     <article class="film rv">
-      <div class="reel"><video muted loop playsinline preload="metadata" controls poster="img/casablanca.jpg" data-auto aria-label="Casablanca film"><source src="vid/casablanca.mp4" type="video/mp4"></video></div>
-      <div><p class="tag">Film 01</p><h3>Casablanca.</h3><p>White architecture, tramlines and the Atlantic.</p>
-        <a class="btn" href="https://www.instagram.com/reel/DgfaAw-IM6b/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a></div>
+      <div class="reel"><video muted loop playsinline preload="metadata" controls poster="img/casablanca.jpg" data-auto aria-label="Film sur Casablanca" data-i18n="films.video1" data-i18n-attr="aria-label"><source src="vid/casablanca.mp4" type="video/mp4"></video></div>
+      <div><p class="tag" data-i18n="films.number1">Film 01</p><h3>Casablanca.</h3><p data-i18n="films.description1">Architecture blanche, lignes de tramway et Atlantique.</p>
+        <a class="btn" href="https://www.instagram.com/reel/DgfaAw-IM6b/" target="_blank" rel="noopener"><span data-i18n="films.watch">Voir sur Instagram</span> <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a></div>
     </article>
 
     <article class="film flip rv">
-      <div class="reel"><video muted loop playsinline preload="metadata" controls poster="img/marrakech.jpg" data-auto aria-label="Marrakech film"><source src="vid/marrakech.mp4" type="video/mp4"></video></div>
-      <div><p class="tag">Film 02</p><h3>Marrakech.</h3><p>Minarets, souks and the rhythm of the medina.</p>
-        <a class="btn" href="https://www.instagram.com/reel/De48EtxIeuQ/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a></div>
+      <div class="reel"><video muted loop playsinline preload="metadata" controls poster="img/marrakech.jpg" data-auto aria-label="Film sur Marrakech" data-i18n="films.video2" data-i18n-attr="aria-label"><source src="vid/marrakech.mp4" type="video/mp4"></video></div>
+      <div><p class="tag" data-i18n="films.number2">Film 02</p><h3>Marrakech.</h3><p data-i18n="films.description2">Minarets, souks et rythme de la médina.</p>
+        <a class="btn" href="https://www.instagram.com/reel/De48EtxIeuQ/" target="_blank" rel="noopener"><span data-i18n="films.watch">Voir sur Instagram</span> <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a></div>
     </article>
 
     <article class="film rv" id="garnier">
-      <div class="reel tall"><video muted loop playsinline preload="metadata" controls poster="img/garnier.jpg" data-auto aria-label="Garnier film"><source src="vid/garnier.mp4" type="video/mp4"></video></div>
-      <div><p class="tag">Brand work</p><h3>Garnier.</h3><p>Hair care, barbershop culture and the people in the room.</p>
-        <a class="btn" href="https://www.instagram.com/reel/Da5UMzLIamU/" target="_blank" rel="noopener">Watch on Instagram <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a></div>
+      <div class="reel tall"><video muted loop playsinline preload="metadata" controls poster="img/garnier.jpg" data-auto aria-label="Film Garnier" data-i18n="films.video3" data-i18n-attr="aria-label"><source src="vid/garnier.mp4" type="video/mp4"></video></div>
+      <div><p class="tag" data-i18n="films.brand">Projet de marque</p><h3>Garnier.</h3><p data-i18n="films.description3">Soin capillaire, culture du barber shop et portraits de celles et ceux qui le font vivre.</p>
+        <a class="btn" href="https://www.instagram.com/reel/Da5UMzLIamU/" target="_blank" rel="noopener"><span data-i18n="films.watch">Voir sur Instagram</span> <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13L14 8z"/></svg></a></div>
     </article>
   </div></section>
 
   <section id="brands" style="background:var(--bg-2)"><div class="wrap">
-    <div class="sec-head rv"><div><p class="tag">Brand film / eyewear</p><h2>Ice style.</h2></div><p class="sub">Eyewear against sunlit rooftops and street walls.</p></div>
-    <div class="reel wide-v rv"><video muted loop playsinline preload="metadata" controls poster="img/icestyle.jpg" data-auto aria-label="Ice Style eyewear film"><source src="vid/icestyle.mp4" type="video/mp4"></video></div>
-    <p class="sub-h rv">Brands I worked with</p>
+    <div class="sec-head rv"><div><p class="tag" data-i18n="brands.tag">Film de marque / lunettes</p><h2 data-i18n="brands.title">Style glacé.</h2></div><p class="sub" data-i18n="brands.description">Des lunettes sur fond de toits baignés de soleil et de murs de rue.</p></div>
+    <div class="reel wide-v rv"><video muted loop playsinline preload="metadata" controls poster="img/icestyle.jpg" data-auto aria-label="Film de lunettes Ice Style" data-i18n="brands.video" data-i18n-attr="aria-label"><source src="vid/icestyle.mp4" type="video/mp4"></video></div>
+    <p class="sub-h rv" data-i18n="brands.subheading">Les marques avec lesquelles j’ai travaillé</p>
     <div class="brands rv"><span>Garnier</span><span>Vintage T-shirt</span><span>Ice Style</span></div>
   </div></section>
 
   <section id="contact" class="contact"><div class="wrap">
     <div class="contact-card">
-      <h2>Let's work together</h2>
-      <p class="contact-sub">Have a project in mind? I’d love to hear about it.</p>
+      <h2 data-i18n="contact.title">Travaillons ensemble</h2>
+      <p class="contact-sub" data-i18n="contact.description">Un projet en tête ? Je serais ravi d’en parler avec vous.</p>
       <div class="contact-links">
         <a class="contact-link" href="https://wa.me/212656895507" target="_blank" rel="noopener">
           <svg class="contact-icon whatsapp-icon" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5" fill="currentColor"/><path fill="currentColor" d="m8.2 26.1-1.4 5.1 5.2-1.4z"/><path fill="#fff" d="M13.5 10.1c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3.1 2 3 4.7 4.1c2.4 1 2.9.8 3.4.8.5-.1 1.7-.7 1.9-1.3.2-.6.2-1.1.1-1.3-.1-.2-.3-.3-.6-.4l-2-.9c-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.3-.8-.7-1.3-1.5-1.5-1.8-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.6-1.5-.8-2.1z"/></svg>
-          <span class="contact-link-copy"><strong>WhatsApp</strong><span>Chat with me directly</span></span>
+          <span class="contact-link-copy"><strong>WhatsApp</strong><span data-i18n="contact.whatsapp">Écrivez-moi directement</span></span>
         </a>
         <div class="instagram-card">
           <svg class="contact-icon instagram-icon" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="ig-gradient" x1="3" y1="33" x2="33" y2="3" gradientUnits="userSpaceOnUse"><stop stop-color="#ffd776"/><stop offset=".35" stop-color="#f56040"/><stop offset=".68" stop-color="#c13584"/><stop offset="1" stop-color="#833ab4"/></linearGradient></defs><rect x="3" y="3" width="30" height="30" rx="9" fill="url(#ig-gradient)"/><rect x="9" y="9" width="18" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="18" cy="18" r="4.3" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="24" cy="12.2" r="1.5" fill="#fff"/></svg>
@@ -297,7 +309,7 @@ footer .wrap{display:flex;justify-content:space-between}
         </div>
         <a class="contact-link" href="mailto:ridahaddad1996@gmail.com">
           <svg class="contact-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="28" height="22" rx="4"/><path d="m6 10 12 10 12-10"/></svg>
-          <span class="contact-link-copy"><strong>Email</strong><span>ridahaddad1996@gmail.com</span></span>
+          <span class="contact-link-copy"><strong data-i18n="contact.email">E-mail</strong><span>ridahaddad1996@gmail.com</span></span>
         </a>
       </div>
     </div>
@@ -305,7 +317,7 @@ footer .wrap{display:flex;justify-content:space-between}
 </main>
 
 <footer><div class="wrap"><span>RIYOX</span><span>2026</span></div></footer>
-<div class="lb" id="lb" role="dialog" aria-label="Enlarged photo"><img alt=""></div>
+<div class="lb" id="lb" role="dialog" aria-label="Photo agrandie" data-i18n="lightbox.label" data-i18n-attr="aria-label"><img alt=""></div>
 
 <script>
 (function(){
@@ -344,6 +356,153 @@ footer .wrap{display:flex;justify-content:space-between}
   document.querySelectorAll('.rv').forEach(function(el){
     if(io&&el.getBoundingClientRect().top>window.innerHeight){el.classList.add('pre');io.observe(el)}
   });
+
+  var translations={
+    fr:{
+      'meta.description':'RIYOX est photographe et vidéaste au Maroc. Découvrez une sélection de projets live, portraits, podcasts, films et marques.',
+      'meta.title':'RIYOX — Photographe & vidéaste','nav.sections':'Sections','nav.language':'Langue',
+      'nav.about':'À propos','nav.live':'Live','nav.portraits':'Portraits','nav.podcast':'Podcast','nav.films':'Films','nav.brands':'Marques','nav.contact':'Contact',
+      'hero.image':'RIYOX portant une casquette et des lunettes de soleil argentées, le regard baissé','hero.role':'Photographe & vidéaste','hero.selected':'Projets choisis',
+      'marquee.portraits':'Portraits & mode','marquee.events':'Événements & festivals','marquee.podcast':'Production de podcasts','marquee.video':'Films & formats courts',
+      'about.image':'Portrait d’un jeune homme aux lunettes dorées devant un mur jaune et un ciel bleu','about.tag':'À propos','about.title':'L’œil derrière l’image.',
+      'about.description':'RIYOX est photographe et vidéaste, attiré par les personnes, les performances et les lieux. Chaque projet prend forme à travers la lumière, le cadrage, le mouvement et un montage soigné.',
+      'about.photo':'Photographie','about.photo1':'Portraits & mode','about.photo2':'Événements & festivals','about.photo3':'Images de marque',
+      'about.video':'Vidéo','about.video1':'Films de marque & cinéma','about.video2':'Podcasts & live','about.video3':'Formats courts',
+      'live.tag':'Événements live & festivals','live.title':'L’énergie du live.','live.description':'Des artistes, des scènes et des nuits de festival saisis sur le vif.',
+      'live.image1':'DJ en robe à capuche devant un écran LED rouge façon graffiti','live.image2':'Artiste en gandoura bleu clair tenant des krakebs en métal',
+      'live.image3':'Artiste en sweat jaune avec un micro sur scène','live.image4':'Rappeur sur scène sous une lumière magenta',
+      'live.subheading':'Sur scène — voix, cordes et instants suspendus','live.image5':'Chanteur en robe brodée blanche et rouge jouant du sintir sur fond de scène cyan',
+      'live.image6':'Guitariste souriant sur scène, avec des congas derrière lui','live.image7':'Photo en noir et blanc d’un rappeur sur scène près d’une structure d’éclairage',
+      'live.image8':'Photo en noir et blanc d’un rappeur accroupi avec un micro','live.image9':'Photo en noir et blanc d’un rappeur devant son pied de micro',
+      'portraits.tag':'Photo de marque & mode','portraits.title':'Identité.','portraits.description':'Des portraits empreints de culture, de caractère et d’un lieu.',
+      'portraits.image1':'Modèle en doudoune noire, bras croisés, dans une boutique avec des bus miniatures en rayon',
+      'portraits.image2':'Jeune homme en maillot du Maroc assis sur un trône sculpté','portraits.image3':'Modèle tressé portant une casquette noire, de profil',
+      'portraits.image4':'Jeune homme drapé dans le drapeau marocain par-dessus un maillot vert',
+      'portraits.image5':'Vendeur d’eau traditionnel en tenue rouge, chapeau à pompon et gobelets en laiton',
+      'portraits.image6':'Modèle tressé devant un mur de graffiti','portraits.image7':'Modèle assis au sol, vêtu de noir et de gris',
+      'portraits.subheading':'Éditorial — couleurs franches, style et lumière naturelle','portraits.image8':'Portrait éditorial avec lunettes de soleil et maillot jaune',
+      'podcast.tag':'Podcast & production vidéo','podcast.title':'À l’antenne.',
+      'podcast.description':'Des sessions podcast cadrées pour placer la voix au centre, des conversations en studio aux interviews de rue.',
+      'podcast.video1':'Invité de podcast parlant sur un toit','podcast.caption1':'Session sur le toit',
+      'podcast.video2':'Chef parlant sur un plateau de studio','podcast.caption2':'Plateau studio',
+      'podcast.video3':'Invité en pull crème lors d’une session en intérieur','podcast.caption3':'Session en intérieur',
+      'podcast.video4':'Invité pendant une interview de rue','podcast.caption4':'Min Zero / Discussion de rue',
+      'films.tag':'Film cinématographique','films.title':'L’image en mouvement.',
+      'films.description':'Lancez la lecture pour regarder. Le son est désactivé jusqu’à ce que vous l’activiez.',
+      'films.video1':'Film sur Casablanca','films.number1':'Film 01','films.description1':'Architecture blanche, lignes de tramway et Atlantique.',
+      'films.watch':'Voir sur Instagram','films.video2':'Film sur Marrakech','films.number2':'Film 02','films.description2':'Minarets, souks et rythme de la médina.',
+      'films.video3':'Film Garnier','films.brand':'Projet de marque',
+      'films.description3':'Soin capillaire, culture du barber shop et portraits de celles et ceux qui le font vivre.',
+      'brands.tag':'Film de marque / lunettes','brands.title':'Style glacé.',
+      'brands.description':'Des lunettes sur fond de toits baignés de soleil et de murs de rue.',
+      'brands.video':'Film de lunettes Ice Style','brands.subheading':'Les marques avec lesquelles j’ai travaillé',
+      'contact.title':'Travaillons ensemble','contact.description':'Un projet en tête ? Je serais ravi d’en parler avec vous.',
+      'contact.whatsapp':'Écrivez-moi directement','contact.email':'E-mail','lightbox.label':'Photo agrandie'
+    },
+    en:{
+      'meta.description':'RIYOX is a photographer and videographer based in Morocco. Explore selected live, portrait, podcast, film and brand work.',
+      'meta.title':'RIYOX — Photographer & Videographer','nav.sections':'Sections','nav.language':'Language',
+      'nav.about':'About','nav.live':'Live','nav.portraits':'Portraits','nav.podcast':'Podcast','nav.films':'Films','nav.brands':'Brands','nav.contact':'Contact',
+      'hero.image':'RIYOX in a cap and silver sunglasses, looking down','hero.role':'Photographer & Videographer','hero.selected':'Selected works',
+      'marquee.portraits':'Portraits & fashion','marquee.events':'Events & festivals','marquee.podcast':'Podcast production','marquee.video':'Cinematic & short-form video',
+      'about.image':'Portrait of a young man in gold sunglasses against a yellow wall and blue sky','about.tag':'About','about.title':'The eye behind the frame.',
+      'about.description':'RIYOX is a photographer and videographer drawn to people, performances and places. Every project is shaped through light, framing, movement and a careful edit.',
+      'about.photo':'Photography','about.photo1':'Portraits & fashion','about.photo2':'Events & festivals','about.photo3':'Brand imagery',
+      'about.video':'Videography','about.video1':'Brand & cinematic films','about.video2':'Podcasts & live','about.video3':'Short-form content',
+      'live.tag':'Live events & festivals','live.title':'Live energy.','live.description':'Artists, stages and festival nights, caught in the moment.',
+      'live.image1':'DJ in a hooded robe playing in front of a red graffiti-style LED screen','live.image2':'Performer in a light blue gandoura holding metal krakeb castanets',
+      'live.image3':'Artist in a yellow hoodie with a microphone on stage','live.image4':'Rapper on stage under magenta light',
+      'live.subheading':'On stage — voices, strings and the moments between','live.image5':'Singer in white and red embroidered robe playing a sintir against cyan stage visuals',
+      'live.image6':'Guitarist smiling on stage with congas behind him','live.image7':'Black and white shot of a rapper on stage beside a lighting truss',
+      'live.image8':'Black and white shot of a rapper crouching with a microphone','live.image9':'Black and white shot of a rapper at the mic stand',
+      'portraits.tag':'Brand & model photography','portraits.title':'Identity.','portraits.description':'Portraits that carry culture, attitude and a sense of place.',
+      'portraits.image1':'Model in a black puffer vest with arms crossed, in a shop with toy buses on the shelf',
+      'portraits.image2':'Young man in a Morocco jersey sitting on a carved throne','portraits.image3':'Model with braids and a black cap, side profile',
+      'portraits.image4':'Young man wrapped in a Moroccan flag over a green jersey',
+      'portraits.image5':'Traditional water seller in a red outfit with a pom-pom hat and brass cups',
+      'portraits.image6':'Model with braids against a graffiti wall','portraits.image7':'Model seated on the floor in black and grey',
+      'portraits.subheading':'Editorial — bold colour, styling and natural light','portraits.image8':'Editorial portrait in sunglasses and a yellow jersey',
+      'podcast.tag':'Podcast & video production','podcast.title':'On air.',
+      'podcast.description':'Podcast sessions framed to keep the speaker at the centre, from indoor conversations to street interviews.',
+      'podcast.video1':'Podcast guest speaking on a rooftop','podcast.caption1':'Rooftop session',
+      'podcast.video2':'Chef speaking at a studio set','podcast.caption2':'Studio set',
+      'podcast.video3':'Guest in a cream sweater, indoor session','podcast.caption3':'Indoor session',
+      'podcast.video4':'Guest during a street interview','podcast.caption4':'Min Zero / Street talk',
+      'films.tag':'Cinematic film','films.title':'Moving pictures.',
+      'films.description':'Press play to watch. Sound is off until you turn it on.',
+      'films.video1':'Casablanca film','films.number1':'Film 01','films.description1':'White architecture, tramlines and the Atlantic.',
+      'films.watch':'Watch on Instagram','films.video2':'Marrakech film','films.number2':'Film 02','films.description2':'Minarets, souks and the rhythm of the medina.',
+      'films.video3':'Garnier film','films.brand':'Brand work',
+      'films.description3':'Hair care, barbershop culture and the people in the room.',
+      'brands.tag':'Brand film / eyewear','brands.title':'Ice style.',
+      'brands.description':'Eyewear against sunlit rooftops and street walls.',
+      'brands.video':'Ice Style eyewear film','brands.subheading':'Brands I worked with',
+      'contact.title':'Let’s work together','contact.description':'Have a project in mind? I’d love to hear about it.',
+      'contact.whatsapp':'Chat with me directly','contact.email':'Email','lightbox.label':'Enlarged photo'
+    },
+    ar:{
+      'meta.description':'ريوكس مصور فوتوغرافي وفيديو في المغرب. اكتشف مجموعة مختارة من أعمال الحفلات والبورتريه والبودكاست والأفلام والعلامات التجارية.',
+      'meta.title':'RIYOX — مصور فوتوغرافي وفيديو','nav.sections':'الأقسام','nav.language':'اللغة',
+      'nav.about':'نبذة','nav.live':'حفلات مباشرة','nav.portraits':'بورتريه','nav.podcast':'بودكاست','nav.films':'أفلام','nav.brands':'علامات تجارية','nav.contact':'تواصل',
+      'hero.image':'ريوكس يرتدي قبعة ونظارة شمسية فضية وينظر إلى الأسفل','hero.role':'مصور فوتوغرافي وفيديو','hero.selected':'أعمال مختارة',
+      'marquee.portraits':'بورتريه وأزياء','marquee.events':'فعاليات ومهرجانات','marquee.podcast':'إنتاج البودكاست','marquee.video':'أفلام سينمائية ومقاطع قصيرة',
+      'about.image':'صورة شاب بنظارة ذهبية أمام جدار أصفر وسماء زرقاء','about.tag':'نبذة','about.title':'العين خلف الإطار.',
+      'about.description':'ريوكس مصور فوتوغرافي وفيديو، يهتم بالناس والعروض والأماكن. يتشكل كل مشروع بالضوء والتأطير والحركة والمونتاج المتقن.',
+      'about.photo':'التصوير الفوتوغرافي','about.photo1':'بورتريه وأزياء','about.photo2':'فعاليات ومهرجانات','about.photo3':'صور العلامات التجارية',
+      'about.video':'تصوير الفيديو','about.video1':'أفلام العلامات التجارية والسينما','about.video2':'بودكاست وفعاليات مباشرة','about.video3':'محتوى قصير',
+      'live.tag':'فعاليات مباشرة ومهرجانات','live.title':'طاقة اللحظة.',
+      'live.description':'فنانون ومنصات وليالي مهرجانات، بلحظاتها الحقيقية.',
+      'live.image1':'منسق موسيقى بلباس ذي قلنسوة أمام شاشة LED حمراء برسوم شبيهة بالغرافيتي',
+      'live.image2':'فنان يرتدي جلبابا أزرق فاتحا ويحمل قراقب معدنية','live.image3':'فنان بسترة صفراء يحمل ميكروفونا على المسرح',
+      'live.image4':'مغني راب على المسرح تحت إضاءة أرجوانية','live.subheading':'على المسرح — أصوات وأوتار ولحظات عابرة',
+      'live.image5':'مغنٍ يرتدي جلبابا أبيض وأحمر مطرزا ويعزف على السنتير أمام خلفية مسرحية سماوية',
+      'live.image6':'عازف غيتار مبتسم على المسرح وخلفه طبول كونغا','live.image7':'صورة بالأبيض والأسود لمغني راب على المسرح بجوار هيكل إضاءة',
+      'live.image8':'صورة بالأبيض والأسود لمغني راب منحنٍ يحمل ميكروفونا','live.image9':'صورة بالأبيض والأسود لمغني راب عند حامل الميكروفون',
+      'portraits.tag':'تصوير العلامات التجارية والأزياء','portraits.title':'هوية.','portraits.description':'صور شخصية تنقل الثقافة والطابع وروح المكان.',
+      'portraits.image1':'عارض يرتدي سترة سوداء مبطنة ويعقد ذراعيه في متجر تعرض رفوفه حافلات ألعاب',
+      'portraits.image2':'شاب بقميص منتخب المغرب جالس على عرش منحوت','portraits.image3':'عارض بضفائر وقبعة سوداء، في لقطة جانبية',
+      'portraits.image4':'شاب ملتف بالعلم المغربي فوق قميص أخضر','portraits.image5':'بائع ماء تقليدي بزي أحمر وقبعة مزينة بكرة وأكواب نحاسية',
+      'portraits.image6':'عارض بضفائر أمام جدار غرافيتي','portraits.image7':'عارض جالس على الأرض بملابس سوداء ورمادية',
+      'portraits.subheading':'تحريري — ألوان جريئة وتنسيق وضوء طبيعي','portraits.image8':'صورة تحريرية بنظارة شمسية وقميص أصفر',
+      'podcast.tag':'إنتاج البودكاست والفيديو','podcast.title':'على الهواء.',
+      'podcast.description':'جلسات بودكاست تضع المتحدث في مركز الصورة، من الحوارات الداخلية إلى مقابلات الشارع.',
+      'podcast.video1':'ضيف بودكاست يتحدث فوق سطح مبنى','podcast.caption1':'جلسة على السطح',
+      'podcast.video2':'طاهٍ يتحدث في موقع تصوير استوديو','podcast.caption2':'تصوير في الاستوديو',
+      'podcast.video3':'ضيف بسترة بلون كريمي في جلسة داخلية','podcast.caption3':'جلسة داخلية',
+      'podcast.video4':'ضيف خلال مقابلة في الشارع','podcast.caption4':'مين زيرو / حديث الشارع',
+      'films.tag':'أفلام سينمائية','films.title':'صور تتحرك.',
+      'films.description':'اضغط للتشغيل والمشاهدة. الصوت مغلق حتى تفعيله.',
+      'films.video1':'فيلم عن الدار البيضاء','films.number1':'فيلم 01','films.description1':'عمارة بيضاء وخطوط الترام والمحيط الأطلسي.',
+      'films.watch':'شاهد على إنستغرام','films.video2':'فيلم عن مراكش','films.number2':'فيلم 02','films.description2':'مآذن وأسواق وإيقاع المدينة العتيقة.',
+      'films.video3':'فيلم غارنييه','films.brand':'عمل لعلامة تجارية',
+      'films.description3':'العناية بالشعر وثقافة الحلاقة والوجوه التي تصنع المكان.',
+      'brands.tag':'فيلم علامة تجارية / نظارات','brands.title':'ستايل آيس.',
+      'brands.description':'نظارات أمام أسطح مشمسة وجدران شوارع.',
+      'brands.video':'فيلم نظارات آيس ستايل','brands.subheading':'علامات تجارية عملت معها',
+      'contact.title':'لنعمل معاً','contact.description':'هل لديك مشروع؟ يسعدني أن أسمع عنه.',
+      'contact.whatsapp':'راسلني مباشرة','contact.email':'البريد الإلكتروني','lightbox.label':'صورة مكبرة'
+    }
+  };
+  function applyLanguage(language){
+    if(!Object.prototype.hasOwnProperty.call(translations,language))language='fr';
+    document.documentElement.lang=language;
+    document.documentElement.dir=language==='ar'?'rtl':'ltr';
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var key=el.getAttribute('data-i18n'),value=translations[language][key];
+      if(typeof value==='undefined')throw new Error('Missing '+language+' translation: '+key);
+      var attribute=el.getAttribute('data-i18n-attr');
+      if(attribute)el.setAttribute(attribute,value);
+      else el.textContent=value;
+    });
+    document.querySelectorAll('.language-switcher button').forEach(function(button){
+      button.setAttribute('aria-pressed',String(button.getAttribute('data-language')===language));
+    });
+    localStorage.setItem('portfolio-language',language);
+  }
+  document.querySelectorAll('.language-switcher button').forEach(function(button){
+    button.addEventListener('click',function(){applyLanguage(button.getAttribute('data-language'))});
+  });
+  applyLanguage(localStorage.getItem('portfolio-language')||'fr');
 
 })();
 </script>
